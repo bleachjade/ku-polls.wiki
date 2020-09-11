@@ -8,6 +8,11 @@
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface (no custom interface yet).
 ## Acceptance Criteria
-- test
+- Application runs, displays list of current poll questions, allows voting on a question, shows vote totals for each answer to a question.
+- Application passes all unit tests.
+- All navigation links work correctly.
+- Application has some CSS styling and text is easy to read.
+- Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
+- All code committed to Github on iteration1 branch and merged into master.
 ## Retrospective
-- test
+- to be added
