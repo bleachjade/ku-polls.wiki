@@ -15,4 +15,4 @@
 - Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
 - All code committed to Github on iteration1 branch and merged into master.
 ## Retrospective
-- to be added
+- to be added.
